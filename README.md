@@ -5,6 +5,11 @@
 </video>
 
 A full-stack web application built for corporate IT teams to manage tasks, track bugs, monitor team performance, and collaborate efficiently.
+## Enhancements 
+
+- Improved documentation clarity  
+- Better understanding of project structure  
+- Added setup improvements  
 
 ## What is a Task Management System?
 
